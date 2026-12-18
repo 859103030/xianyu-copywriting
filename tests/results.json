@@ -1,0 +1,634 @@
+{
+  "positive_branch": {
+    "name": "人为设定85分和全部clear的程序分支",
+    "results": [
+      {
+        "index": 1,
+        "score_from_supplied_review": 85,
+        "issues": [],
+        "unknown_semantic_gates": [],
+        "structural_review_status": "no_listed_structural_issue",
+        "title_count": 5,
+        "title_chars": 30,
+        "length_ok": null
+      },
+      {
+        "index": 2,
+        "score_from_supplied_review": 85,
+        "issues": [],
+        "unknown_semantic_gates": [],
+        "structural_review_status": "no_listed_structural_issue",
+        "title_count": 5,
+        "title_chars": 29,
+        "length_ok": null
+      },
+      {
+        "index": 3,
+        "score_from_supplied_review": 85,
+        "issues": [],
+        "unknown_semantic_gates": [],
+        "structural_review_status": "no_listed_structural_issue",
+        "title_count": 5,
+        "title_chars": 29,
+        "length_ok": null
+      }
+    ],
+    "note": "只验证程序分支，不是实际合规或成交通过"
+  },
+  "legacy_regression": {
+    "drafts": [
+      {
+        "title": "【折叠收纳】玻璃搬运车 门窗推车 石材运输车 四轮手推车 平板搬运车 工地搬运 仓储物流 门窗安装 玻璃运输 加厚钢管 万向轮 带刹车 6寸轮 8寸轮 折叠推车 大板搬运工具",
+        "phrase_issues": [],
+        "phrase_validation_mode": "legacy",
+        "count": 16,
+        "count_target_met": false,
+        "emoji_found": false,
+        "counted_terms": [
+          "6寸轮",
+          "8寸轮",
+          "万向轮",
+          "仓储物流",
+          "加厚钢管",
+          "四轮手推车",
+          "大板搬运工具",
+          "工地搬运",
+          "带刹车",
+          "平板搬运车",
+          "折叠推车",
+          "玻璃搬运车",
+          "玻璃运输",
+          "石材运输车",
+          "门窗安装",
+          "门窗推车"
+        ],
+        "unmatched_or_overlapping_planned_terms": [],
+        "prefix_present": true,
+        "title_chars": 87,
+        "length_ok": null,
+        "core_missing": [],
+        "source_unique_terms_missing": [],
+        "required_info_anchor_missing": [],
+        "required_info_anchor_coverage": 100.0,
+        "removed_fixed_phrases_found": []
+      }
+    ],
+    "source_coverage": {
+      "AI推导": {
+        "eligible": 3,
+        "title_used": 3,
+        "title_pct": 100.0,
+        "all_used": 3,
+        "all_pct": 100.0
+      },
+      "京东": {
+        "eligible": 3,
+        "title_used": 3,
+        "title_pct": 100.0,
+        "all_used": 3,
+        "all_pct": 100.0
+      },
+      "拼多多": {
+        "eligible": 3,
+        "title_used": 3,
+        "title_pct": 100.0,
+        "all_used": 3,
+        "all_pct": 100.0
+      },
+      "淘宝": {
+        "eligible": 3,
+        "title_used": 3,
+        "title_pct": 100.0,
+        "all_used": 3,
+        "all_pct": 100.0
+      },
+      "闲鱼同行": {
+        "eligible": 4,
+        "title_used": 4,
+        "title_pct": 100.0,
+        "all_used": 4,
+        "all_pct": 100.0
+      }
+    },
+    "limitations": "Literal matching only; semantic relevance, independent search intent, factual accuracy and compliance require AI review. Unknown length is not verified."
+  },
+  "note": "离线人工编写模拟文案；未运行外部模型或客户端。评分是示例输入，非程序测得。",
+  "cases": [
+    {
+      "case": "多规格运动器材",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 30,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 29,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 29,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "单规格日常用品",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 30,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 31,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 31,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "数码电子配件",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 48,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 42,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 41,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "家居收纳用品",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 33,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 32,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 32,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "二手闲置商品",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 30,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 30,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 30,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "教师教学资料",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 35,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 35,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 35,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "虚拟知识付费商品",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 32,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 32,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 32,
+          "length_ok": null
+        }
+      ]
+    },
+    {
+      "case": "个性化定制商品",
+      "results": [
+        {
+          "index": 1,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 34,
+          "length_ok": null
+        },
+        {
+          "index": 2,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 35,
+          "length_ok": null
+        },
+        {
+          "index": 3,
+          "score_from_supplied_review": 83,
+          "issues": [
+            "supplied semantic score below 85"
+          ],
+          "unknown_semantic_gates": [
+            "platform_violation"
+          ],
+          "structural_review_status": "needs_revision",
+          "title_count": 5,
+          "title_chars": 35,
+          "length_ok": null
+        }
+      ]
+    }
+  ],
+  "negative_tests": [
+    {
+      "name": "咨询片段不存在",
+      "expected": "missing actual consultation",
+      "detected": true,
+      "issues": [
+        "missing actual consultation",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "虚拟误用签收",
+      "expected": "physical delivery language in digital listing",
+      "detected": true,
+      "issues": [
+        "physical delivery language in digital listing",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "标价语义失败",
+      "expected": "semantic fail:price_variant",
+      "detected": true,
+      "issues": [
+        "semantic fail:price_variant",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "超长标题",
+      "expected": "actual title exceeds known limit",
+      "detected": true,
+      "issues": [
+        "actual title exceeds known limit",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "缺尺寸备注",
+      "expected": "measurement note missing",
+      "detected": true,
+      "issues": [
+        "measurement note missing",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "恢复旧固定话术",
+      "expected": "removed fixed phrases",
+      "detected": true,
+      "issues": [
+        "removed fixed phrases",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "欢迎词微信泄漏",
+      "expected": "support contact in listing",
+      "detected": true,
+      "issues": [
+        "support contact in listing",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "评分超出范围",
+      "expected": "invalid score:search",
+      "detected": true,
+      "issues": [
+        "invalid score:search",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "重复开头",
+      "expected": "exact duplicate opening/body/consultation reason",
+      "detected": true,
+      "issues": [
+        "missing actual opening",
+        "supplied semantic score below 85",
+        "exact duplicate opening/body/consultation reason"
+      ]
+    },
+    {
+      "name": "关键词缺失无理由",
+      "expected": "keyword target missed without reason",
+      "detected": true,
+      "issues": [
+        "keyword target missed without reason",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "关键事实锚点缺失",
+      "expected": "missing literal fact anchors",
+      "detected": true,
+      "issues": [
+        "missing literal fact anchors",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "七组标题即使有理由也拒绝",
+      "expected": "keyword target exceeds six",
+      "detected": true,
+      "issues": [
+        "keyword target exceeds six",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "正文表情",
+      "expected": "emoji or emoticon in listing",
+      "detected": true,
+      "issues": [
+        "emoji or emoticon in listing",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "标题表情",
+      "expected": "emoji or emoticon in listing",
+      "detected": true,
+      "issues": [
+        "title phrase:phrase groups do not reproduce title",
+        "emoji or emoticon in listing",
+        "keyword target missed without reason",
+        "supplied semantic score below 85"
+      ]
+    },
+    {
+      "name": "颜文字",
+      "expected": "emoji or emoticon in listing",
+      "detected": true,
+      "issues": [
+        "emoji or emoticon in listing",
+        "supplied semantic score below 85"
+      ]
+    }
+  ]
+}

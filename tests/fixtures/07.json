@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "digital",
+    "delivery": "digital",
+    "multiple_variants": false,
+    "measured_dimensions": false
+  },
+  "keywords": [
+    {
+      "term": "个人记账教程",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "记账入门",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "收支分类",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "月度整理",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "预算记录",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "财务整理",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "日常记账",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "PDF教程",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "记账方法",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "新手记账",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "个人收支",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "电子教程",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "20页教程",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "记账学习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "账目整理",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "个人记账教程"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "原创个人记账入门教程",
+      "anchors": [
+        "原创个人记账入门教程"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "PDF",
+      "anchors": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "20页",
+      "anchors": [
+        "20页"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "包含收支分类和月度整理",
+      "anchors": [
+        "包含收支分类和月度整理"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "售价19元",
+      "anchors": [
+        "售价19元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】个人记账教程 记账入门 收支分类 月度整理 预算记录",
+      "body": "刚开始记账，不知道怎么给日常支出分类？这份教程从基础整理讲起。\n\n【产品特点】\n原创个人记账入门教程，可先了解基础记账方法。\n包含收支分类和月度整理，分别对应日常分类与月底回顾。\nPDF格式，先确认阅读设备。\n20页，明确资料范围。\n售价19元，价格对应这一份教程，不包含代记账。\n\n【资料内容】\n原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。\n\n【购买须知】\n1、交付方式待核实，收到文件后核对内容、页数及打开情况，有异常及时沟通。\n2、如果已经开始记账但分类不清，可以先核对教程内容。",
+      "planned_terms": [
+        "个人记账教程",
+        "记账入门",
+        "收支分类",
+        "月度整理",
+        "预算记录"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "个人记账教程",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "记账入门",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "收支分类",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "月度整理",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "预算记录",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "刚开始记账，不知道怎么给日常支出分类？这份教程从基础整理讲起。",
+      "consultation": "如果已经开始记账但分类不清，可以先核对教程内容。",
+      "consultation_reason": "分类问题",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "刚开始记账，不知道怎么给日常支出分类？这份教程从基础整理讲起。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "刚开始记账，不知道怎么给日常支出分类？这份教程从基础整理讲起。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "原创个人记账入门教程，可先了解基础记账方法。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "如果已经开始记账但分类不清，可以先核对教程内容。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】个人记账教程 收支分类 月度整理 预算记录 财务整理",
+      "body": "月底想回看收支，可以先了解分类和月度整理方法。\n\n【产品特点】\n包含收支分类和月度整理，分别对应日常分类与月底回顾。\n原创个人记账入门教程，可先了解基础记账方法。\n20页，明确资料范围。\nPDF格式，先确认阅读设备。\n售价19元，价格对应这一份教程，不包含代记账。\n\n【资料内容】\n原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。\n\n【购买须知】\n1、交付方式待核实，收到文件后核对内容、页数及打开情况，有异常及时沟通。\n2、主要想整理日常收支还是做月度回顾？可以先确认章节范围。",
+      "planned_terms": [
+        "个人记账教程",
+        "收支分类",
+        "月度整理",
+        "预算记录",
+        "财务整理"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "个人记账教程",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "收支分类",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "月度整理",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "预算记录",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "财务整理",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "月底想回看收支，可以先了解分类和月度整理方法。",
+      "consultation": "主要想整理日常收支还是做月度回顾？可以先确认章节范围。",
+      "consultation_reason": "回顾需求",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "月底想回看收支，可以先了解分类和月度整理方法。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "月底想回看收支，可以先了解分类和月度整理方法。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "包含收支分类和月度整理，分别对应日常分类与月底回顾。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "主要想整理日常收支还是做月度回顾？可以先确认章节范围。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】个人记账教程 月度整理 预算记录 财务整理 日常记账",
+      "body": "不确定是不是适合新手，可以先看内容范围和文件格式。\n\n【产品特点】\n售价19元，价格对应这一份教程，不包含代记账。\nPDF格式，先确认阅读设备。\n20页，明确资料范围。\n原创个人记账入门教程，可先了解基础记账方法。\n包含收支分类和月度整理，分别对应日常分类与月底回顾。\n\n【资料内容】\n原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。\n\n【购买须知】\n1、交付方式待核实，收到文件后核对内容、页数及打开情况，有异常及时沟通。\n2、如果只接受某种文件格式，可以先核对PDF是否合适。",
+      "planned_terms": [
+        "个人记账教程",
+        "月度整理",
+        "预算记录",
+        "财务整理",
+        "日常记账"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "个人记账教程",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "月度整理",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "预算记录",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "财务整理",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "日常记账",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "不确定是不是适合新手，可以先看内容范围和文件格式。",
+      "consultation": "如果只接受某种文件格式，可以先核对PDF是否合适。",
+      "consultation_reason": "文件格式",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "不确定是不是适合新手，可以先看内容范围和文件格式。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "不确定是不是适合新手，可以先看内容范围和文件格式。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价19元，价格对应这一份教程，不包含代记账。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "原创个人记账入门教程，PDF共20页，包含收支分类和月度整理，售价19元。仅提供教程，不承诺收益或代记账服务。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "如果只接受某种文件格式，可以先核对PDF是否合适。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

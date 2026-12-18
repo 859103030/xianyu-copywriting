@@ -1,0 +1,523 @@
+{
+  "product": {
+    "kind": "physical",
+    "delivery": "courier",
+    "multiple_variants": true,
+    "measured_dimensions": true
+  },
+  "keywords": [
+    {
+      "term": "网球车",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "网球捡球车",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "训练球车",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "多球训练",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "网球教学",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "球场器材",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "折叠球车",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "带轮球车",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "网球收纳",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "教练用球车",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "个人练球",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "球具整理",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "50cm小号",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "90cm大号",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "网球训练器材",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "网球车"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "可折叠支架",
+      "anchors": [
+        "可折叠支架"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "底部带轮",
+      "anchors": [
+        "底部带轮"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "50cm小号",
+      "anchors": [
+        "50cm小号"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "90cm大号",
+      "anchors": [
+        "90cm大号"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "小号80元",
+      "anchors": [
+        "小号80元"
+      ]
+    },
+    {
+      "id": "F5",
+      "label": "大号120元",
+      "anchors": [
+        "大号120元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】网球车 网球捡球车 训练球车 多球训练 网球教学",
+      "body": "多球训练时，球集中放在车里，不用每次提着球袋走。\n\n【产品特点】\n可折叠支架，练完可以收起来，减少闲置空间。\n底部带轮，球场内换位置不用一直拎球袋。\n50cm小号可先按摆放空间选。\n90cm大号可按站立取球需求选。\n小号80元、大号120元，两个价格分别对应实际款式。\n\n【款式】\n页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、平时自己练球还是带课？可以先说一下使用场景，再确认尺寸。",
+      "planned_terms": [
+        "网球车",
+        "网球捡球车",
+        "训练球车",
+        "多球训练",
+        "网球教学"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "网球车",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "网球捡球车",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "训练球车",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "多球训练",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "网球教学",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "多球训练时，球集中放在车里，不用每次提着球袋走。",
+      "consultation": "平时自己练球还是带课？可以先说一下使用场景，再确认尺寸。",
+      "consultation_reason": "训练场景",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "多球训练时，球集中放在车里，不用每次提着球袋走。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "多球训练时，球集中放在车里，不用每次提着球袋走。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "可折叠支架，练完可以收起来，减少闲置空间。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "平时自己练球还是带课？可以先说一下使用场景，再确认尺寸。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】网球车 训练球车 多球训练 网球教学 球场器材",
+      "body": "教练在球场来回换位置，带轮球车可以直接推着走。\n\n【产品特点】\n底部带轮，球场内换位置不用一直拎球袋。\n可折叠支架，练完可以收起来，减少闲置空间。\n90cm大号可按站立取球需求选。\n50cm小号可先按摆放空间选。\n小号80元、大号120元，两个价格分别对应实际款式。\n\n【款式】\n页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、家里收纳位置有多大？拍前可以先核对折叠后的实际占用空间。",
+      "planned_terms": [
+        "网球车",
+        "训练球车",
+        "多球训练",
+        "网球教学",
+        "球场器材"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "网球车",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "训练球车",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "多球训练",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "网球教学",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "球场器材",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "教练在球场来回换位置，带轮球车可以直接推着走。",
+      "consultation": "家里收纳位置有多大？拍前可以先核对折叠后的实际占用空间。",
+      "consultation_reason": "收纳空间",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "教练在球场来回换位置，带轮球车可以直接推着走。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "教练在球场来回换位置，带轮球车可以直接推着走。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "底部带轮，球场内换位置不用一直拎球袋。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "家里收纳位置有多大？拍前可以先核对折叠后的实际占用空间。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】网球车 多球训练 网球教学 球场器材 折叠球车",
+      "body": "想在两种高度之间选一个，先看看站着取球和收纳的需求。\n\n【产品特点】\n小号80元、大号120元，两个价格分别对应实际款式。\n50cm小号可先按摆放空间选。\n90cm大号可按站立取球需求选。\n可折叠支架，练完可以收起来，减少闲置空间。\n底部带轮，球场内换位置不用一直拎球袋。\n\n【款式】\n页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、习惯站着取球还是坐着整理？可以先确认哪种高度合适。",
+      "planned_terms": [
+        "网球车",
+        "多球训练",
+        "网球教学",
+        "球场器材",
+        "折叠球车"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "网球车",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "多球训练",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "网球教学",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "球场器材",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "折叠球车",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "想在两种高度之间选一个，先看看站着取球和收纳的需求。",
+      "consultation": "习惯站着取球还是坐着整理？可以先确认哪种高度合适。",
+      "consultation_reason": "取球高度",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "想在两种高度之间选一个，先看看站着取球和收纳的需求。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "想在两种高度之间选一个，先看看站着取球和收纳的需求。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "小号80元、大号120元，两个价格分别对应实际款式。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "页面标价对应50cm小号，小号80元；90cm大号，大号120元。常站着取球可考虑大号，收纳空间有限可先核对小号尺寸。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "习惯站着取球还是坐着整理？可以先确认哪种高度合适。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

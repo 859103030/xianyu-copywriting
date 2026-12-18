@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "physical",
+    "delivery": "pickup",
+    "multiple_variants": false,
+    "measured_dimensions": false
+  },
+  "keywords": [
+    {
+      "term": "二手台灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "桌面照明",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "学习台灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "书桌台灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "闲置台灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "台灯转让",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "床头照明",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "桌灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "二手桌灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "日常照明",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "书房用品",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "自提台灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "开关正常",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "底座划痕",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "旧台灯",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "二手台灯"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "二手台灯",
+      "anchors": [
+        "二手台灯"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "开关正常",
+      "anchors": [
+        "开关正常"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "底座有划痕",
+      "anchors": [
+        "底座有划痕"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "仅台灯",
+      "anchors": [
+        "仅台灯"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "售价25元",
+      "anchors": [
+        "售价25元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】二手台灯 桌面照明 学习台灯 书桌台灯 闲置台灯",
+      "body": "书桌需要一盏普通台灯，可以看看这盏二手的，底座有划痕。\n\n【产品特点】\n二手台灯，可用于普通桌面照明。\n开关正常，交接时可以重点检查开关。\n底座有划痕，介意成色的先确认。\n仅台灯，避免误以为附送其他物件。\n售价25元，按现有状态考虑是否合适。\n\n【产品规格】\n二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。\n\n【购买须知】\n1、自提时请当面检查外观、开关状态及已说明的划痕，有异常及时沟通。\n2、比较在意底座划痕的，可以先确认具体瑕疵情况。",
+      "planned_terms": [
+        "二手台灯",
+        "桌面照明",
+        "学习台灯",
+        "书桌台灯",
+        "闲置台灯"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "二手台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "桌面照明",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "学习台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "书桌台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "闲置台灯",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "书桌需要一盏普通台灯，可以看看这盏二手的，底座有划痕。",
+      "consultation": "比较在意底座划痕的，可以先确认具体瑕疵情况。",
+      "consultation_reason": "瑕疵细节",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "书桌需要一盏普通台灯，可以看看这盏二手的，底座有划痕。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "书桌需要一盏普通台灯，可以看看这盏二手的，底座有划痕。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "二手台灯，可用于普通桌面照明。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "比较在意底座划痕的，可以先确认具体瑕疵情况。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】二手台灯 学习台灯 书桌台灯 闲置台灯 台灯转让",
+      "body": "如果主要想补一个桌面照明，先看看实际功能状态和瑕疵。\n\n【产品特点】\n开关正常，交接时可以重点检查开关。\n二手台灯，可用于普通桌面照明。\n仅台灯，避免误以为附送其他物件。\n底座有划痕，介意成色的先确认。\n售价25元，按现有状态考虑是否合适。\n\n【产品规格】\n二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。\n\n【购买须知】\n1、自提时请当面检查外观、开关状态及已说明的划痕，有异常及时沟通。\n2、打算放在书桌还是床头？可以先核对使用位置。",
+      "planned_terms": [
+        "二手台灯",
+        "学习台灯",
+        "书桌台灯",
+        "闲置台灯",
+        "台灯转让"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "二手台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "学习台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "书桌台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "闲置台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "台灯转让",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "如果主要想补一个桌面照明，先看看实际功能状态和瑕疵。",
+      "consultation": "打算放在书桌还是床头？可以先核对使用位置。",
+      "consultation_reason": "摆放位置",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "如果主要想补一个桌面照明，先看看实际功能状态和瑕疵。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "如果主要想补一个桌面照明，先看看实际功能状态和瑕疵。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "开关正常，交接时可以重点检查开关。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "打算放在书桌还是床头？可以先核对使用位置。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】二手台灯 书桌台灯 闲置台灯 台灯转让 床头照明",
+      "body": "在意成色的朋友先注意底座划痕，这盏灯开关正常。\n\n【产品特点】\n售价25元，按现有状态考虑是否合适。\n底座有划痕，介意成色的先确认。\n仅台灯，避免误以为附送其他物件。\n二手台灯，可用于普通桌面照明。\n开关正常，交接时可以重点检查开关。\n\n【产品规格】\n二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。\n\n【购买须知】\n1、自提时请当面检查外观、开关状态及已说明的划痕，有异常及时沟通。\n2、自提前可以确认交接地点和可当面检查的时间。",
+      "planned_terms": [
+        "二手台灯",
+        "书桌台灯",
+        "闲置台灯",
+        "台灯转让",
+        "床头照明"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "二手台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "书桌台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "闲置台灯",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "台灯转让",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "床头照明",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "在意成色的朋友先注意底座划痕，这盏灯开关正常。",
+      "consultation": "自提前可以确认交接地点和可当面检查的时间。",
+      "consultation_reason": "自提交接",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "在意成色的朋友先注意底座划痕，这盏灯开关正常。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "在意成色的朋友先注意底座划痕，这盏灯开关正常。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价25元，按现有状态考虑是否合适。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "二手台灯，售价25元，仅台灯；开关正常，底座有划痕。适合接受现有成色且需要普通桌面照明的人，不保证未核实的亮度等参数。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "自提前可以确认交接地点和可当面检查的时间。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "physical",
+    "delivery": "courier",
+    "multiple_variants": false,
+    "measured_dimensions": false
+  },
+  "keywords": [
+    {
+      "term": "定制木质姓名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "木质名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "姓名定制",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "桌面名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "原木色名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "个性姓名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "桌面摆件",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "姓名文字定制",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "木牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "定制桌牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "个人名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "单个名牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "木质桌牌",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "桌面装饰",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "定制礼物",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "定制木质姓名牌"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "定制木质姓名牌",
+      "anchors": [
+        "定制木质姓名牌"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "仅定制姓名文字",
+      "anchors": [
+        "仅定制姓名文字"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "原木色",
+      "anchors": [
+        "原木色"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "单个",
+      "anchors": [
+        "单个"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "售价39元",
+      "anchors": [
+        "售价39元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】定制木质姓名牌 木质名牌 姓名定制 桌面名牌 原木色名牌",
+      "body": "桌面需要一个写自己名字的牌子，可以定制姓名文字。\n\n【产品特点】\n定制木质姓名牌，用于展示姓名。\n仅定制姓名文字，避免误以为支持图案定制。\n原木色，可按摆放风格考虑。\n单个，明确数量。\n售价39元，价格对应一个姓名牌。\n\n【产品规格】\n原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、拍前可以先发需要定制的姓名，核对文字。",
+      "planned_terms": [
+        "定制木质姓名牌",
+        "木质名牌",
+        "姓名定制",
+        "桌面名牌",
+        "原木色名牌"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "定制木质姓名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "木质名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "姓名定制",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "桌面名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "原木色名牌",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "桌面需要一个写自己名字的牌子，可以定制姓名文字。",
+      "consultation": "拍前可以先发需要定制的姓名，核对文字。",
+      "consultation_reason": "文字核对",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "桌面需要一个写自己名字的牌子，可以定制姓名文字。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "桌面需要一个写自己名字的牌子，可以定制姓名文字。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "定制木质姓名牌，用于展示姓名。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "拍前可以先发需要定制的姓名，核对文字。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】定制木质姓名牌 姓名定制 桌面名牌 原木色名牌 个性姓名牌",
+      "body": "想送一份带名字的小礼物，先确认需要定制的姓名。\n\n【产品特点】\n仅定制姓名文字，避免误以为支持图案定制。\n定制木质姓名牌，用于展示姓名。\n单个，明确数量。\n原木色，可按摆放风格考虑。\n售价39元，价格对应一个姓名牌。\n\n【产品规格】\n原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、如果是送礼用，可以先确认姓名写法是否正确。",
+      "planned_terms": [
+        "定制木质姓名牌",
+        "姓名定制",
+        "桌面名牌",
+        "原木色名牌",
+        "个性姓名牌"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "定制木质姓名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "姓名定制",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "桌面名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "原木色名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "个性姓名牌",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "想送一份带名字的小礼物，先确认需要定制的姓名。",
+      "consultation": "如果是送礼用，可以先确认姓名写法是否正确。",
+      "consultation_reason": "送礼姓名",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "想送一份带名字的小礼物，先确认需要定制的姓名。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "想送一份带名字的小礼物，先确认需要定制的姓名。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "仅定制姓名文字，避免误以为支持图案定制。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "如果是送礼用，可以先确认姓名写法是否正确。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】定制木质姓名牌 桌面名牌 原木色名牌 个性姓名牌 桌面摆件",
+      "body": "只需要文字姓名定制的朋友，可以看看这款原木色木牌。\n\n【产品特点】\n售价39元，价格对应一个姓名牌。\n原木色，可按摆放风格考虑。\n单个，明确数量。\n定制木质姓名牌，用于展示姓名。\n仅定制姓名文字，避免误以为支持图案定制。\n\n【产品规格】\n原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、有其他图案需求的话可以先问清楚；目前只确认支持姓名文字。",
+      "planned_terms": [
+        "定制木质姓名牌",
+        "桌面名牌",
+        "原木色名牌",
+        "个性姓名牌",
+        "桌面摆件"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "定制木质姓名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "桌面名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "原木色名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "个性姓名牌",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "桌面摆件",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "只需要文字姓名定制的朋友，可以看看这款原木色木牌。",
+      "consultation": "有其他图案需求的话可以先问清楚；目前只确认支持姓名文字。",
+      "consultation_reason": "定制范围",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "只需要文字姓名定制的朋友，可以看看这款原木色木牌。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "只需要文字姓名定制的朋友，可以看看这款原木色木牌。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价39元，价格对应一个姓名牌。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "原木色定制木质姓名牌，单个售价39元，仅定制姓名文字；不承诺图案、尺寸变化或其他定制服务。下单前确认姓名文字。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "有其他图案需求的话可以先问清楚；目前只确认支持姓名文字。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

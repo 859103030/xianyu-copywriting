@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "digital",
+    "delivery": "digital",
+    "multiple_variants": false,
+    "measured_dimensions": false
+  },
+  "keywords": [
+    {
+      "term": "一年级语文识字练习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "小学语文",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "识字练习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "课堂练习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "课后复习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "生字巩固",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "语文资料",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "PDF练习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "可打印资料",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "低年级语文",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "识字教学",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "语文教师",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "练习册",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "12页练习",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "小学识字",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "一年级语文识字练习"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "自编一年级语文识字练习",
+      "anchors": [
+        "自编一年级语文识字练习"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "PDF",
+      "anchors": [
+        "PDF"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "12页",
+      "anchors": [
+        "12页"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "可打印",
+      "anchors": [
+        "可打印"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "售价9元",
+      "anchors": [
+        "售价9元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】一年级语文识字练习 小学语文 识字练习 课堂练习 课后复习",
+      "body": "一年级识字课后想安排一些巩固练习，可以看看这份自编资料。\n\n【产品特点】\n自编一年级语文识字练习，用于识字巩固。\nPDF格式，使用前可先确认设备能打开。\n12页，明确资料范围。\n可打印，方便安排纸面练习。\n售价9元，价格对应这一份资料。\n\n【资料内容】\n自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。\n\n【购买须知】\n1、交付方式待核实，收到文件后核对页数、格式及是否可正常打开，异常及时沟通。\n2、不确定是否符合当前教学进度，可以先确认涉及的识字内容。",
+      "planned_terms": [
+        "一年级语文识字练习",
+        "小学语文",
+        "识字练习",
+        "课堂练习",
+        "课后复习"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "一年级语文识字练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "小学语文",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "识字练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "课堂练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "课后复习",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "一年级识字课后想安排一些巩固练习，可以看看这份自编资料。",
+      "consultation": "不确定是否符合当前教学进度，可以先确认涉及的识字内容。",
+      "consultation_reason": "教学进度",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "一年级识字课后想安排一些巩固练习，可以看看这份自编资料。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "一年级识字课后想安排一些巩固练习，可以看看这份自编资料。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "自编一年级语文识字练习，用于识字巩固。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "不确定是否符合当前教学进度，可以先确认涉及的识字内容。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】一年级语文识字练习 识字练习 课堂练习 课后复习 生字巩固",
+      "body": "老师准备课堂练习时，可以先核对练习内容是否符合当前教学进度。\n\n【产品特点】\nPDF格式，使用前可先确认设备能打开。\n自编一年级语文识字练习，用于识字巩固。\n可打印，方便安排纸面练习。\n12页，明确资料范围。\n售价9元，价格对应这一份资料。\n\n【资料内容】\n自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。\n\n【购买须知】\n1、交付方式待核实，收到文件后核对页数、格式及是否可正常打开，异常及时沟通。\n2、是课堂练习还是课后巩固？可以先核对用途。",
+      "planned_terms": [
+        "一年级语文识字练习",
+        "识字练习",
+        "课堂练习",
+        "课后复习",
+        "生字巩固"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "一年级语文识字练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "识字练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "课堂练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "课后复习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "生字巩固",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "老师准备课堂练习时，可以先核对练习内容是否符合当前教学进度。",
+      "consultation": "是课堂练习还是课后巩固？可以先核对用途。",
+      "consultation_reason": "课堂用途",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "老师准备课堂练习时，可以先核对练习内容是否符合当前教学进度。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "老师准备课堂练习时，可以先核对练习内容是否符合当前教学进度。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "PDF格式，使用前可先确认设备能打开。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "是课堂练习还是课后巩固？可以先核对用途。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】一年级语文识字练习 课堂练习 课后复习 生字巩固 语文资料",
+      "body": "给孩子复习生字前，先看看资料适用年级和文件格式。\n\n【产品特点】\n售价9元，价格对应这一份资料。\n12页，明确资料范围。\n可打印，方便安排纸面练习。\n自编一年级语文识字练习，用于识字巩固。\nPDF格式，使用前可先确认设备能打开。\n\n【资料内容】\n自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。\n\n【购买须知】\n1、交付方式待核实，收到文件后核对页数、格式及是否可正常打开，异常及时沟通。\n2、需要打印使用的话，可以先确认PDF格式是否适合。",
+      "planned_terms": [
+        "一年级语文识字练习",
+        "课堂练习",
+        "课后复习",
+        "生字巩固",
+        "语文资料"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "一年级语文识字练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "课堂练习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "课后复习",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "生字巩固",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "语文资料",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "给孩子复习生字前，先看看资料适用年级和文件格式。",
+      "consultation": "需要打印使用的话，可以先确认PDF格式是否适合。",
+      "consultation_reason": "打印格式",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "给孩子复习生字前，先看看资料适用年级和文件格式。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "给孩子复习生字前，先看看资料适用年级和文件格式。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价9元，价格对应这一份资料。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "自编一年级语文识字练习，PDF共12页，可打印，售价9元。单份资料，适合一年级识字练习；不承诺提分，教材版本未确认。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "需要打印使用的话，可以先确认PDF格式是否适合。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

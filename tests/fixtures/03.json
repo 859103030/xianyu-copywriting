@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "physical",
+    "delivery": "courier",
+    "multiple_variants": false,
+    "measured_dimensions": false
+  },
+  "keywords": [
+    {
+      "term": "USB-C转HDMI转接器",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "Type-C转HDMI",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "视频转接器",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "显示器连接",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "外接屏幕",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "电脑转接头",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "投影连接",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "USB-C配件",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "HDMI转换头",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "办公外接屏",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "笔记本配件",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "视频输出",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "单个转接器",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "转接配件",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "外接显示",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "USB-C转HDMI转接器"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "USB-C转HDMI转接器",
+      "anchors": [
+        "USB-C转HDMI转接器"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "支持视频输出的USB-C设备",
+      "anchors": [
+        "支持视频输出的USB-C设备"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "单个转接器",
+      "anchors": [
+        "单个转接器"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "售价35元",
+      "anchors": [
+        "售价35元"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "无附赠线材",
+      "anchors": [
+        "无附赠线材"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】USB-C转HDMI转接器 Type-C转HDMI 视频转接器 显示器连接 外接屏幕",
+      "body": "办公时想把支持视频输出的USB-C设备接到显示器，可以用这个转接器。\n\n【产品特点】\nUSB-C转HDMI转接器，用于符合条件的外接显示连接。\n支持视频输出的USB-C设备才适用，先确认设备能力。\n单个转接器，不会误以为是整套设备。\n无附赠线材，手头没有线材需另外准备。\n售价35元，价格对应这一个转接器。\n\n【产品规格】\n单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、可以发一下设备型号，先确认是否具备视频输出条件。",
+      "planned_terms": [
+        "USB-C转HDMI转接器",
+        "Type-C转HDMI",
+        "视频转接器",
+        "显示器连接",
+        "外接屏幕"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "USB-C转HDMI转接器",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "Type-C转HDMI",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "视频转接器",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "显示器连接",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "外接屏幕",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "办公时想把支持视频输出的USB-C设备接到显示器，可以用这个转接器。",
+      "consultation": "可以发一下设备型号，先确认是否具备视频输出条件。",
+      "consultation_reason": "设备型号",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "办公时想把支持视频输出的USB-C设备接到显示器，可以用这个转接器。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "办公时想把支持视频输出的USB-C设备接到显示器，可以用这个转接器。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "USB-C转HDMI转接器，用于符合条件的外接显示连接。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "可以发一下设备型号，先确认是否具备视频输出条件。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】USB-C转HDMI转接器 视频转接器 显示器连接 外接屏幕 电脑转接头",
+      "body": "开会接投影前，先确认设备接口具备视频输出能力，避免买错。\n\n【产品特点】\n支持视频输出的USB-C设备才适用，先确认设备能力。\nUSB-C转HDMI转接器，用于符合条件的外接显示连接。\n无附赠线材，手头没有线材需另外准备。\n单个转接器，不会误以为是整套设备。\n售价35元，价格对应这一个转接器。\n\n【产品规格】\n单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、显示器或投影是什么接口？可以先核对连接需求。",
+      "planned_terms": [
+        "USB-C转HDMI转接器",
+        "视频转接器",
+        "显示器连接",
+        "外接屏幕",
+        "电脑转接头"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "USB-C转HDMI转接器",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "视频转接器",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "显示器连接",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "外接屏幕",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "电脑转接头",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "开会接投影前，先确认设备接口具备视频输出能力，避免买错。",
+      "consultation": "显示器或投影是什么接口？可以先核对连接需求。",
+      "consultation_reason": "显示接口",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "开会接投影前，先确认设备接口具备视频输出能力，避免买错。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "开会接投影前，先确认设备接口具备视频输出能力，避免买错。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "支持视频输出的USB-C设备才适用，先确认设备能力。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "显示器或投影是什么接口？可以先核对连接需求。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】USB-C转HDMI转接器 显示器连接 外接屏幕 电脑转接头 投影连接",
+      "body": "不是所有USB-C接口都能输出视频，拍前先看设备型号。\n\n【产品特点】\n售价35元，价格对应这一个转接器。\n单个转接器，不会误以为是整套设备。\n无附赠线材，手头没有线材需另外准备。\nUSB-C转HDMI转接器，用于符合条件的外接显示连接。\n支持视频输出的USB-C设备才适用，先确认设备能力。\n\n【产品规格】\n单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、手头是否已有HDMI线材？拍前可以确认所需配件。",
+      "planned_terms": [
+        "USB-C转HDMI转接器",
+        "显示器连接",
+        "外接屏幕",
+        "电脑转接头",
+        "投影连接"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "USB-C转HDMI转接器",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "显示器连接",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "外接屏幕",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "电脑转接头",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "投影连接",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "不是所有USB-C接口都能输出视频，拍前先看设备型号。",
+      "consultation": "手头是否已有HDMI线材？拍前可以确认所需配件。",
+      "consultation_reason": "线材配置",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "不是所有USB-C接口都能输出视频，拍前先看设备型号。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "不是所有USB-C接口都能输出视频，拍前先看设备型号。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价35元，价格对应这一个转接器。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "单个USB-C转HDMI转接器，售价35元，无附赠线材。仅适用于支持视频输出的USB-C设备；分辨率等未确认，不作承诺。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "手头是否已有HDMI线材？拍前可以确认所需配件。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

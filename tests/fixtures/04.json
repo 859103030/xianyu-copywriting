@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "physical",
+    "delivery": "courier",
+    "multiple_variants": false,
+    "measured_dimensions": true
+  },
+  "keywords": [
+    {
+      "term": "布艺收纳箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "折叠收纳箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "衣柜整理箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "家居收纳",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "换季衣物",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "衣物整理",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "米色收纳箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "布艺箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "卧室收纳",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "衣柜储物",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "折叠储物箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "家用整理箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "40cm收纳箱",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "叠放衣物",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "收纳用品",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "布艺收纳箱"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "布艺收纳箱",
+      "anchors": [
+        "布艺收纳箱"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "可折叠",
+      "anchors": [
+        "可折叠"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "40×30×25cm",
+      "anchors": [
+        "40×30×25cm"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "米色",
+      "anchors": [
+        "米色"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "售价29元",
+      "anchors": [
+        "售价29元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】布艺收纳箱 折叠收纳箱 衣柜整理箱 家居收纳 换季衣物",
+      "body": "换季衣物零散放在衣柜里，可以集中装进收纳箱。\n\n【产品特点】\n布艺收纳箱，换季衣物可集中放。\n可折叠，不用时可以收起来。\n40×30×25cm，先核对柜内空间。\n米色，适合按家中配色考虑。\n售价29元，买前可核对预算。\n\n【产品规格】\n米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、衣柜格子的长宽高可以先量一下，拍前核对是否放得下。",
+      "planned_terms": [
+        "布艺收纳箱",
+        "折叠收纳箱",
+        "衣柜整理箱",
+        "家居收纳",
+        "换季衣物"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "布艺收纳箱",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "折叠收纳箱",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "衣柜整理箱",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "家居收纳",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "换季衣物",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "换季衣物零散放在衣柜里，可以集中装进收纳箱。",
+      "consultation": "衣柜格子的长宽高可以先量一下，拍前核对是否放得下。",
+      "consultation_reason": "柜内尺寸",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "换季衣物零散放在衣柜里，可以集中装进收纳箱。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "换季衣物零散放在衣柜里，可以集中装进收纳箱。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "布艺收纳箱，换季衣物可集中放。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "衣柜格子的长宽高可以先量一下，拍前核对是否放得下。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】布艺收纳箱 衣柜整理箱 家居收纳 换季衣物 衣物整理",
+      "body": "不常用的箱子放着占空间，这款不用时可以折叠起来。\n\n【产品特点】\n可折叠，不用时可以收起来。\n布艺收纳箱，换季衣物可集中放。\n米色，适合按家中配色考虑。\n40×30×25cm，先核对柜内空间。\n售价29元，买前可核对预算。\n\n【产品规格】\n米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、主要收纳换季衣服还是杂物？可以先确认使用需求。",
+      "planned_terms": [
+        "布艺收纳箱",
+        "衣柜整理箱",
+        "家居收纳",
+        "换季衣物",
+        "衣物整理"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "布艺收纳箱",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "衣柜整理箱",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "家居收纳",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "换季衣物",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "衣物整理",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "不常用的箱子放着占空间，这款不用时可以折叠起来。",
+      "consultation": "主要收纳换季衣服还是杂物？可以先确认使用需求。",
+      "consultation_reason": "收纳用途",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "不常用的箱子放着占空间，这款不用时可以折叠起来。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "不常用的箱子放着占空间，这款不用时可以折叠起来。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "可折叠，不用时可以收起来。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "主要收纳换季衣服还是杂物？可以先确认使用需求。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】布艺收纳箱 家居收纳 换季衣物 衣物整理 米色收纳箱",
+      "body": "想放进衣柜格子里，先对照箱子的长宽高。\n\n【产品特点】\n售价29元，买前可核对预算。\n40×30×25cm，先核对柜内空间。\n米色，适合按家中配色考虑。\n布艺收纳箱，换季衣物可集中放。\n可折叠，不用时可以收起来。\n\n【产品规格】\n米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、如果在意颜色搭配，可以先核对米色是否合适。",
+      "planned_terms": [
+        "布艺收纳箱",
+        "家居收纳",
+        "换季衣物",
+        "衣物整理",
+        "米色收纳箱"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "布艺收纳箱",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "家居收纳",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "换季衣物",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "衣物整理",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "米色收纳箱",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "想放进衣柜格子里，先对照箱子的长宽高。",
+      "consultation": "如果在意颜色搭配，可以先核对米色是否合适。",
+      "consultation_reason": "颜色搭配",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "想放进衣柜格子里，先对照箱子的长宽高。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "想放进衣柜格子里，先对照箱子的长宽高。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价29元，买前可核对预算。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "米色布艺收纳箱，售价29元，单款40×30×25cm。手工测量，可能存在少许误差，合理误差范围内请勿仅以此为由申请退换货。先测摆放空间，留出取放余量。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "如果在意颜色搭配，可以先核对米色是否合适。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}

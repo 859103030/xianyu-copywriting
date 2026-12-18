@@ -1,0 +1,516 @@
+{
+  "product": {
+    "kind": "physical",
+    "delivery": "courier",
+    "multiple_variants": false,
+    "measured_dimensions": false
+  },
+  "keywords": [
+    {
+      "term": "硅胶沥水垫",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "水槽垫",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "厨房沥水垫",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "台面垫",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "碗杯沥水",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "厨房台面",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "灰色硅胶垫",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "水洗沥水垫",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "单片装",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "洗杯用品",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "厨房用品",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "水槽旁收纳",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "餐具晾放",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "洗碗辅助",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    },
+    {
+      "term": "台面整理",
+      "sources": [
+        "AI推导（模拟）"
+      ],
+      "category": "候选词"
+    }
+  ],
+  "core_terms": [
+    "硅胶沥水垫"
+  ],
+  "required_info": [
+    {
+      "id": "F0",
+      "label": "硅胶沥水垫",
+      "anchors": [
+        "硅胶沥水垫"
+      ]
+    },
+    {
+      "id": "F1",
+      "label": "灰色",
+      "anchors": [
+        "灰色"
+      ]
+    },
+    {
+      "id": "F2",
+      "label": "单片装",
+      "anchors": [
+        "单片装"
+      ]
+    },
+    {
+      "id": "F3",
+      "label": "可水洗",
+      "anchors": [
+        "可水洗"
+      ]
+    },
+    {
+      "id": "F4",
+      "label": "售价15元",
+      "anchors": [
+        "售价15元"
+      ]
+    }
+  ],
+  "max_title_chars": null,
+  "phrase_schema_required": true,
+  "drafts": [
+    {
+      "title": "【用途参考】硅胶沥水垫 水槽垫 厨房沥水垫 台面垫 碗杯沥水",
+      "body": "洗完杯子没地方临时放？水槽旁铺个沥水垫，集中晾放。\n\n【产品特点】\n硅胶沥水垫，洗好的杯碗可集中放置。\n可水洗，日常清理可以直接用水。\n灰色，选购时可以按台面颜色搭配。\n单片装，适合只需要一块垫子的场景。\n售价15元，买前可直接确认预算。\n\n【产品规格】\n灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、水槽旁主要放杯子还是碗？可以先确认摆放需求。",
+      "planned_terms": [
+        "硅胶沥水垫",
+        "水槽垫",
+        "厨房沥水垫",
+        "台面垫",
+        "碗杯沥水"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "硅胶沥水垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "水槽垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "厨房沥水垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "台面垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "碗杯沥水",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "精准搜索",
+      "opening": "洗完杯子没地方临时放？水槽旁铺个沥水垫，集中晾放。",
+      "consultation": "水槽旁主要放杯子还是碗？可以先确认摆放需求。",
+      "consultation_reason": "餐具用途",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "洗完杯子没地方临时放？水槽旁铺个沥水垫，集中晾放。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "洗完杯子没地方临时放？水槽旁铺个沥水垫，集中晾放。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "硅胶沥水垫，洗好的杯碗可集中放置。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "水槽旁主要放杯子还是碗？可以先确认摆放需求。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【使用场景】硅胶沥水垫 厨房沥水垫 台面垫 碗杯沥水 厨房台面",
+      "body": "厨房台面经常摆着刚洗好的餐具，可以用一块垫子集中放。\n\n【产品特点】\n可水洗，日常清理可以直接用水。\n硅胶沥水垫，洗好的杯碗可集中放置。\n单片装，适合只需要一块垫子的场景。\n灰色，选购时可以按台面颜色搭配。\n售价15元，买前可直接确认预算。\n\n【产品规格】\n灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、台面可用空间有限的话，拍前可以先核对实际尺寸。",
+      "planned_terms": [
+        "硅胶沥水垫",
+        "厨房沥水垫",
+        "台面垫",
+        "碗杯沥水",
+        "厨房台面"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "硅胶沥水垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "厨房沥水垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "台面垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "碗杯沥水",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "厨房台面",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "痛点需求",
+      "opening": "厨房台面经常摆着刚洗好的餐具，可以用一块垫子集中放。",
+      "consultation": "台面可用空间有限的话，拍前可以先核对实际尺寸。",
+      "consultation_reason": "台面空间",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "厨房台面经常摆着刚洗好的餐具，可以用一块垫子集中放。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "厨房台面经常摆着刚洗好的餐具，可以用一块垫子集中放。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "可水洗，日常清理可以直接用水。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "台面可用空间有限的话，拍前可以先核对实际尺寸。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    },
+    {
+      "title": "【选购参考】硅胶沥水垫 台面垫 碗杯沥水 厨房台面 灰色硅胶垫",
+      "body": "只需要一片日常沥水垫的朋友，可以先看材质和包装数量。\n\n【产品特点】\n售价15元，买前可直接确认预算。\n灰色，选购时可以按台面颜色搭配。\n单片装，适合只需要一块垫子的场景。\n硅胶沥水垫，洗好的杯碗可集中放置。\n可水洗，日常清理可以直接用水。\n\n【产品规格】\n灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。\n\n【购买须知】\n1、收到快递后请尽量先验货再签收，检查外观、配件及明显质量问题，有异常及时拍照留证并联系我沟通。\n2、如果在意清洗方式，可以先确认是否适合自己的使用习惯。",
+      "planned_terms": [
+        "硅胶沥水垫",
+        "台面垫",
+        "碗杯沥水",
+        "厨房台面",
+        "灰色硅胶垫"
+      ],
+      "title_phrase_groups": [
+        {
+          "text": "硅胶沥水垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "台面垫",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "碗杯沥水",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "厨房台面",
+          "kind": "product_phrase"
+        },
+        {
+          "text": "灰色硅胶垫",
+          "kind": "product_phrase"
+        }
+      ],
+      "strategy": "顾虑咨询",
+      "opening": "只需要一片日常沥水垫的朋友，可以先看材质和包装数量。",
+      "consultation": "如果在意清洗方式，可以先确认是否适合自己的使用习惯。",
+      "consultation_reason": "清洗方式",
+      "score": {
+        "search": {
+          "points": 13,
+          "evidence": "候选词为模拟推导，未核实搜索热度和平台长度。"
+        },
+        "audience": {
+          "points": 9,
+          "evidence": "只需要一片日常沥水垫的朋友，可以先看材质和包装数量。"
+        },
+        "opening": {
+          "points": 9,
+          "evidence": "只需要一片日常沥水垫的朋友，可以先看材质和包装数量。"
+        },
+        "benefits": {
+          "points": 12,
+          "evidence": "售价15元，买前可直接确认预算。"
+        },
+        "objections": {
+          "points": 12,
+          "evidence": "灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。"
+        },
+        "selection": {
+          "points": 9,
+          "evidence": "灰色硅胶沥水垫，单片装，售价15元；只有这一款。适合水槽旁有临时晾放餐具需求的人，尺寸未确认，不保证适合所有台面。"
+        },
+        "consultation": {
+          "points": 10,
+          "evidence": "如果在意清洗方式，可以先确认是否适合自己的使用习惯。"
+        },
+        "natural": {
+          "points": 5,
+          "evidence": "具体使用表达，未添加虚构个人经历。"
+        },
+        "diversity": {
+          "points": 4,
+          "evidence": "不同开头、卖点顺序和咨询原因；主体事实保持一致。"
+        }
+      },
+      "gates": {
+        "fabricated_facts": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "fabricated_social_proof": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "price_variant": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "irrelevant_brand": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "false_promotion": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "platform_violation": {
+          "status": "unknown",
+          "evidence": "未实时核验闲鱼类目及准入规则。"
+        },
+        "unconfirmed_promise": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "unfair_after_sales": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "missing_specific_cta": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        },
+        "mechanical_duplicates": {
+          "status": "clear",
+          "evidence": "仅按本测试给定事实复核；非平台或法律结论。"
+        }
+      },
+      "title_exception": "",
+      "source_exception": "只用模拟AI词，未提供真实跨平台素材。"
+    }
+  ]
+}
